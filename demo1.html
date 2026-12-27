@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PyScript Output</title>
+
+    <link rel="stylesheet"
+    href="https://pyscript.net/releases/2025.2.3/core.css">
+
+    <script type="module"
+    src="https://pyscript.net/releases/2025.2.3/core.js">
+    </script>
+</head>
+
+<body>
+
+    <h2>PyScript Program</h2>
+
+    <div id="output"></div>
+
+    <py-script>
+        from pyscript import display
+        from datetime import date
+
+        print("Hello world")
+        display("Hello")
+        today = date.today()
+        display(today.strftime("%d-%m-%Y"))
+        display(date.today())
+    </py-script>
+
+</body>
+</html>
